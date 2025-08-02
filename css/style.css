@@ -1,0 +1,133 @@
+*{
+    box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+}
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/* start container */
+.cont{
+    background-color: #0d1a2d;
+    width: 100%;
+    height: 100vh;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+/* end container */
+/* start card properities */
+.card{
+    background-color: #15273f;
+    width: 300px;
+    height: 550px;
+    padding: 25px;
+    display: flex;
+    flex-flow: column wrap;
+    align-items: flex-start;
+    color: #889bbb;
+    border-radius: 8px;
+    word-spacing: -1px;
+    margin-bottom: 50px;
+}
+/* the image and the text below */
+.image{
+    position: relative;
+    width: 250px;
+    height: 250px;
+}
+.imagetext .image>img{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    position: absolute;
+}
+.view{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    position: absolute;
+    background-color: #0bb5c8a8;
+    display: none;
+}
+.imagetext .image .view img{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+
+.imagetext .image:hover .view{
+    display: block;
+}
+.imagetext h1 a{
+    text-decoration: none;
+    color: #fcffff;
+    font-size: 24px;
+}
+.imagetext h1:hover a{
+    color: #2fdfdf;
+}
+.imagetext p{
+    font-size: 14px;
+}
+/* end(the image and the text below) */
+/* the price and time */
+.flexparent{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border-bottom: 1.5px solid #889bbb;
+    margin-bottom: 20px;
+}
+.flexbox{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 95px;
+}
+.flexbox2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 95px;
+}
+/* end(the price and time) */
+/* start creation name */
+.flexparent2{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+}
+.flexparent2 img{
+    width: 40px;
+    height: 40px;
+}
+.flexparent2 p a{
+    text-decoration: none;
+    color: #fcffff;
+}
+.flexparent2 p a:hover{
+    color: #889bbb;
+}
+/* end creation name */
+/* start attribution */
+.attribution { 
+    font-size: 11px; 
+    text-align: center; 
+    color: #fcffff;
+}
+.attribution a { 
+    text-decoration: none;
+    background-color: hsl(228, 45%, 44%);
+    padding: 10px;
+    border-radius: 5px; 
+    color: #fcffff;
+}
+/* end attribution */
+/* end card properties */
